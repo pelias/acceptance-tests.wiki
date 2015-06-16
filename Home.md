@@ -5,7 +5,7 @@
 
 1. Develop locally, test using local setup and/or vagrant
 
-2. Submit PR (to api, openstreetmap, etc) with `.travis.yaml` configured as follows:
+2. Submit PR (to api, openstreetmap, etc) with a continuous integration platform configured as follows:
     * Run unit tests
     * Run vagrant instance with 
         * regions to be imported
@@ -14,7 +14,7 @@
 
 3. Get team buy-in `(+2) === (+1) + (+1)`
 
-4. Merge code and tests to `master`, with `.travis.yaml` configured as follows:
+4. Merge code and tests to `master`, with a continuous integration platform configured as follows:
     * Run unit tests
     * Run acceptance tests against `staging` API
 

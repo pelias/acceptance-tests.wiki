@@ -20,7 +20,7 @@
 
 5. Manually confirm `staging`
 
-6. Merge code to `production` branch, which should
+6. Merge code and tests to `production` branch, which should
     * Kick off an automated build/deploy process (at least in the case of `API`)
-    * Run acceptance tests against `production` API
+    * Run acceptance tests from `production` branch against `production` API
     * In case of regressions, revert latest changes and rebuild/redeploy previous working build

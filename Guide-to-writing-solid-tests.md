@@ -99,6 +99,20 @@ At some point in the future we will define some truths about which records are m
 
 #### Don't assume all users are in the same geography as you
 
+Following on from the above, some terms are very common and there is no 'correct' answer without a geographic bias.
+
+```
+// literally 'main station' (rail)
+"in": {
+  "input": "hauptbahnhof"
+},
+"expected": {
+  "properties": [ { "text": "Hauptbahnhof, Bremen" } ],
+  "priorityThresh": Infinity
+}
+```
+
+It's also worth noting the cultural differences such as whether an address is specified as `number, street` or `street, number`
 
 ---
 

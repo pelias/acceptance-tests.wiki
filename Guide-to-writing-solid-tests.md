@@ -1,12 +1,14 @@
 #### Test one thing at a time
 
-It's tempting to make a 'super' test which covers many different features, it seems to save time and energy.
+It's tempting to make a 'super' test which covers many different features.
 
 Unfortunately this can lead to brittle tests, as the case will fail on multiple conditions; making debugging and subsequent re-factoring a pain.
 
 Ask yourself "what am I testing here?" and focus on asserting that single behaviour, try to avoid testing as much of the rest of the system as you possibly can.
 
 Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
+
+Remember to focus on the *quality* of the test not the *quantity* of assertions it makes.
 
 The case below is a good example of this, it is **very** strict in that the query must return these exact 2 records in the top 2 results. If a change is made to *any* of the properties the test will fail.
 

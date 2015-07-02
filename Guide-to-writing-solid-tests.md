@@ -82,7 +82,7 @@ At some point in the future we will define some truths about which records are m
 },
 "expected": {
   "properties": [ { "text": "New York City, Manhattan, NY" } ],
-  "priorityThresh": 3
+  "priorityThresh": 5
 }
 
 // better
@@ -91,7 +91,7 @@ At some point in the future we will define some truths about which records are m
 },
 "expected": {
   "properties": [ { "text": "Union Square, New York County, NY" } ],
-  "priorityThresh": 3
+  "priorityThresh": 5
 }
 ```
 

@@ -6,9 +6,10 @@ Ask yourself "what am I testing here?" and focus on asserting that single behavi
 
 Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
 
-example of a brittle test case with too much going on:
+The case below is a good example of this, it is **very** strict in that the query must return these exact 2 records in the top 2 results. If a change is made to *any* of the properties the test will fail.
 
 ```javascript
+// bad
 "in": {
   "input": "yankee stadium"
 },
@@ -39,6 +40,19 @@ example of a brittle test case with too much going on:
     }
   ],
   "priorityThresh": 2
+}
+
+// good
+"in": {
+  "input": "yankee stadium"
+},
+"expected": {
+  "properties": [
+    {
+      "text": "Yankee Stadium, Bronx, NY"
+    }
+  ],
+  "priorityThresh": 1
 }
 ```
 

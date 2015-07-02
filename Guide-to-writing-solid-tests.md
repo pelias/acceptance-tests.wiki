@@ -120,4 +120,35 @@ It's also worth noting the cultural differences such as whether an address is sp
 
 It shouldn't have to be mentioned but I've seen it a fair few times, the tests are a source of truth that the system is working correctly, each case should be carefully checked before being committed.
 
-A good example is this test case
+A good example is this test case I found in our repo for railway stations near the mapzen nyc office. The top result is for the centroid of the [BMT Broadway Line](http://www.openstreetmap.org/way/46340228).
+
+Please fact check the test case is logically correct before committing it, this can be as simple as looking it up in openstreetmap and dropping the geojson in geojson.io to give it a quick sanity check.
+
+```javascript
+// bad
+"in": {
+  "lat": 40.744243,
+  "lon": -73.990342,
+  "categories": "transport,transport:station"
+},
+"expected": {
+  "properties": [
+    {
+      "name": "BMT Broadway Line",
+      "alpha3": "USA",
+      "admin0": "United States",
+      "admin1": "New York",
+      "admin1_abbr": "NY",
+      "admin2": "New York County",
+      "local_admin": "Manhattan",
+      "locality": "New York",
+      "neighborhood": "Flatiron District",
+      "text": "BMT Broadway Line, Manhattan, NY",
+      "category": [
+        "transport",
+        "transport:rail"
+      ]
+    }
+  ]
+}
+```

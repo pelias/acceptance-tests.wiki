@@ -158,3 +158,11 @@ Please fact check the test case is logically correct before committing it, this 
   ]
 }
 ```
+
+---
+
+#### Categories
+
+A special note on categories, they are likely to change and the order elements in the array is not guaranteed, it's best to avoid testing categories unless you have to.
+
+

@@ -6,7 +6,7 @@ Unfortunately this can lead to brittle tests, as the case will fail on multiple 
 
 Ask yourself "what am I testing here?" and focus on asserting that single behaviour, try to avoid testing as much of the rest of the system as you possibly can.
 
-Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
+Creating separate tests for other features allows you to file them in the correct directory and group and run similar cases easily.
 
 Remember to focus on the *quality*, *succinctness* and *strength* of the test not the *quantity* of assertions it makes, tests should be flexible enough to continue passing as unrelated changes are made to the system, and allow us to avoid repetitive re-factoring just to keep them passing.
 

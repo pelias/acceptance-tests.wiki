@@ -196,4 +196,81 @@ A special note on the feedback app, these test cases should be carefully checked
 }
 ```
 
+---
 
+#### Attach comments and metadata to your tests
+
+You can add arbitrary properties to your test and they will be ignored by the parser, use them to help others to understand your tests or remind your future self what you were doing.
+
+```javascript
+// bad
+{
+  "id": "10",
+  "status": "pass",
+  "endpoint": "reverse",
+  "in": {
+    "lat": 51.47945855891035,
+    "lon": -3.2018280029296875
+  },
+  "expected": {
+    "properties": [{
+      "admin1": "Cardiff"
+    }]
+  },
+  "unexpected": {
+    "properties": [{
+      "admin1": "Caerdydd#Cardiff"
+    }]
+  }
+}
+
+// good
+{
+  "name": "address type",
+  "priorityThresh": 3,
+  "description": [
+    "These tests ensure that address records are stored in a layer which is distict from the POI layers",
+    "see: https://github.com/pelias/openstreetmap/issues/29",
+    "see: https://github.com/pelias/pelias/issues/60"
+  ],
+  "tests": [
+    {
+      "id": "1",
+      "user": "missinglink",
+      "endpoint": "search",
+      "description": [
+        "Ensure address records are stored in the 'osmaddress' layer."
+      ],
+      "in": {
+        "input": "102 Fleet Street",
+        "lat": 51.53177,
+        "lon": -0.06672
+      },
+      "expected": {
+        "properties": [{
+          "id": "address-osmnode-1401849738",
+          "layer": "osmaddress"
+        }]
+      }
+    },
+```
+
+this is also super important if you want to mark a test as `status: fail`:
+
+```javascript
+{
+  "id": 5,
+  "status": "fail",
+  "issue": "https://github.com/pelias/api/issues/149",
+  "type": "dev",
+  "user": "Randy",
+  "in": {
+    "input": "new york, new york"
+  },
+  "expected": {
+    "properties": [
+      "New York City, New York"
+    ]
+  }
+}
+```

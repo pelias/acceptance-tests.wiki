@@ -62,7 +62,7 @@ We can actually change it to be *even more* strict while making the test less br
 
 #### Avoid ambiguous place names
 
-One of our current pain points is the term 'New York' which refers to both a city and a state, as well as many other regions and venues. (it also contains the term 'york' to make thing even more confusing)
+One of our current pain points is the term 'New York' which refers to both a city and a state, as well as many other regions and venues. (it also contains the term 'york' to make things even more confusing)
 
 At some point in the future we will define some truths about which records are more 'important' and should rank higher, in the mean-time we should avoid assuming that the term 'London' refers to either 'London, UK' or 'London, Ontario' or 'London, Tulare County, CA' etc. etc.
 

@@ -255,7 +255,7 @@ You can add arbitrary properties to your test and they will be ignored by the pa
     },
 ```
 
-this is also super important if you want to mark a test as `status: fail`:
+this is also super important if you want to mark a test as `status: fail`
 
 ```javascript
 {

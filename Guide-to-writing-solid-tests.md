@@ -126,7 +126,7 @@ It's also worth noting the cultural differences such as whether an address is sp
 
 It shouldn't have to be mentioned but I've seen it a fair few times, the tests are a source of truth that the system is working correctly, each case should be carefully checked before being committed.
 
-A good example is this test case I found in our repo for railway stations near the mapzen nyc office. The top result is for the centroid of the [BMT Broadway Line](http://www.openstreetmap.org/way/46340228) and actually asserts that this bug is present.
+A good example is this test case I found in our repo for railway stations near the mapzen nyc office. The top result is for the centroid of the [BMT Broadway Line](http://www.openstreetmap.org/way/46340228) which means we are telling users there is a train station where there isn't.
 
 Please fact check the test case is logically correct before committing it, this can be as simple as looking it up in openstreetmap and dropping the geojson in geojson.io to give it a quick sanity check.
 

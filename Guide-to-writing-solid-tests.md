@@ -66,8 +66,8 @@ One of our current pain points is the term 'New York' which refers to both a cit
 
 At some point in the future we will define some truths about which records are more 'important' and should rank higher, in the mean-time we should avoid assuming that the term 'London' refers to either 'London, UK' or 'London, Ontario' or 'London, Tulare County, CA' etc. etc.
 
-bad:
 ```javascript
+// bad
 "in": {
   "input": "springfield"
 },
@@ -75,10 +75,8 @@ bad:
   "properties": [ { "text": "Springfield, Windsor County, VT" } ],
   "priorityThresh": 1
 }
-```
 
-better:
-```javascript
+// better
 "in": {
   "input": "new york city, ny"
 },
@@ -86,10 +84,8 @@ better:
   "properties": [ { "text": "New York City, Manhattan, NY" } ],
   "priorityThresh": 3
 }
-```
 
-better:
-```javascript
+// better
 "in": {
   "input": "union square, ny"
 },

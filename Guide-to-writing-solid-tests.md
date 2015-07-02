@@ -8,7 +8,7 @@ Ask yourself "what am I testing here?" and focus on asserting that single behavi
 
 Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
 
-Remember to focus on the *quality*, *succinctness* and *strength* of the test not the *quantity* of assertions it makes, tests should be able to continue to pass as changes are made to the system, and allow us to avoid repetitive re-factoring just to keep them passing.
+Remember to focus on the *quality*, *succinctness* and *strength* of the test not the *quantity* of assertions it makes, tests should be flexible enough to continue passing as unrelated changes are made to the system, and allow us to avoid repetitive re-factoring just to keep them passing.
 
 The case below is a good example of this, it is **very** strict in that the query must return these exact 2 records in the top 2 results. If a change is made to *any* of the properties the test will fail.
 

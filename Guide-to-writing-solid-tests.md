@@ -116,7 +116,8 @@ It's also worth noting the cultural differences such as whether an address is sp
 
 ---
 
+#### Do not copy->paste the actual to the expected!
 
-Things to avoid:
+It shouldn't have to be mentioned but I've seen it a fair few times, the tests are a source of truth that the system is working correctly, each case should be carefully checked before being committed.
 
-#### copy->paste the 'actual' to the 'expected'
+A good example is this test case

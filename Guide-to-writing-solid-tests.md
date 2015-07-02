@@ -205,6 +205,8 @@ A special note on the feedback app, these test cases should be carefully checked
 }
 ```
 
+there are [many](https://github.com/pelias/acceptance-tests/blob/master/test_cases/feedback_pass.json#L96) [many](https://github.com/pelias/acceptance-tests/blob/master/test_cases/feedback_pass.json#L471) [more](https://github.com/pelias/acceptance-tests/blob/master/test_cases/feedback_pass.json#L1380)
+
 ---
 
 #### Attach comments and metadata to your tests

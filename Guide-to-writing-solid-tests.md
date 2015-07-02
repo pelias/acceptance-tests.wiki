@@ -76,13 +76,22 @@ At some point in the future we will define some truths about which records are m
   "priorityThresh": 1
 }
 
+// bad
+"in": {
+  "input": "new york, ny"
+},
+"expected": {
+  "properties": [ { "text": "New York City, Manhattan, NY" } ],
+  "priorityThresh": 5
+}
+
 // better
 "in": {
   "input": "new york city, ny"
 },
 "expected": {
   "properties": [ { "text": "New York City, Manhattan, NY" } ],
-  "priorityThresh": 5
+  "priorityThresh": 2
 }
 
 // best
@@ -97,7 +106,7 @@ At some point in the future we will define some truths about which records are m
     "text": "Singarpuram, Madurai, Tamil Nadu",
     "layer": "neighborhood"
   } ],
-  "priorityThresh": 5
+  "priorityThresh": 2
 }
 ```
 

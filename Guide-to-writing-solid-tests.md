@@ -1,7 +1,10 @@
-
 #### Test one thing at a time
 
-It's tempting to make a 'super' test which covers many different features. This can lead to brittle tests as the case will fail on multiple conditions; making debugging and subsequent re-factoring tricky.
+It's tempting to make a 'super' test which covers many different features. This can lead to brittle tests as a case will fail on multiple conditions; making debugging and subsequent re-factoring tricky.
+
+Ask yourself "what am I testing here?" and focus on asserting that single behaviour, try to avoid testing as much of the rest of the system as you possibly can.
+
+Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
 
 bad:
 

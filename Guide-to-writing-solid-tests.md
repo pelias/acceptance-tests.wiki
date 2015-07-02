@@ -172,7 +172,7 @@ A special note on categories, they are likely to change and the order elements i
 A special note on the feedback app, these test cases should be carefully checked before merging. There are a bunch of test cases which don't really make much sense except to ensure the system behaves the same as it did the day of the test.
 
 ```javascript
-// what magic is this?
+// what magic is powering this?
 "in": {
   "input": "65c dana st"
 },

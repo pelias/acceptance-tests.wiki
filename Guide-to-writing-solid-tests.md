@@ -60,7 +60,9 @@ We can actually change it to be *even more* strict while making the test less br
 
 ---
 
-#### Use a complete and unambiguous name when not testing linguistics
+#### Avoid ambiguous place names
+
+
 
 bad:
 ```javascript
@@ -86,6 +88,13 @@ bad:
   ]
 }
 ```
+
+---
+
+#### Don't assume all users are in the same geography as you
+
+
+---
 
 
 Things to avoid:

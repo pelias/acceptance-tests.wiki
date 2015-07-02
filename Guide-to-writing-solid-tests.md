@@ -55,37 +55,47 @@ We can actually change it to be *even more* strict while making the test less br
 "expected": {
   "properties": [ { "text": "Yankee Stadium, Bronx, NY" } ],
   "priorityThresh": 1
-},
+}
 ```
 
 ---
 
 #### Avoid ambiguous place names
 
+One of our current pain points is the term 'New York' which refers to both a city and a state, as well as many other regions and venues.
 
+At some point in the future we will define some truths about which records are more 'important' and should rank higher, in the mean-time we should avoid assuming that the term 'London' refers to either 'London, UK' or 'London, Ontario' or 'London, Tulare County, CA' etc. etc.
 
 bad:
 ```javascript
-"endpoint": "search/coarse",
 "in": {
-  "lat": 40.744243,
-  "lon": -73.990342,
-  "input": "new york"
+  "input": "springfield"
 },
-"unexpected": {
-  "properties": [
-    {
-      "name": "New York City",
-      "alpha3": "USA",
-      "admin0": "United States",
-      "admin1": "New York",
-      "admin1_abbr": "NY",
-      "admin2": "New York County",
-      "local_admin": "Manhattan",
-      "locality": "New York",
-      "text": "New York City, Manhattan, NY"
-    }
-  ]
+"expected": {
+  "properties": [ { "text": "Springfield, Windsor County, VT" } ],
+  "priorityThresh": 1
+}
+```
+
+better:
+```javascript
+"in": {
+  "input": "new york city, ny"
+},
+"expected": {
+  "properties": [ { "text": "New York City, Manhattan, NY" } ],
+  "priorityThresh": 3
+}
+```
+
+better:
+```javascript
+"in": {
+  "input": "union square, ny"
+},
+"expected": {
+  "properties": [ { "text": "Union Square, New York County, NY" } ],
+  "priorityThresh": 3
 }
 ```
 

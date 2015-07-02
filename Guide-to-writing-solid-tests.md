@@ -165,4 +165,35 @@ Please fact check the test case is logically correct before committing it, this 
 
 A special note on categories, they are likely to change and the order elements in the array is not guaranteed, it's best to avoid testing categories unless you have to.
 
+---
+
+#### Feedback App
+
+A special note on the feedback app, these test cases should be carefully checked before merging. There are a bunch of test cases which don't really make much sense except to ensure the system behaves the same as it did the day of the test.
+
+```javascript
+// what magic is this?
+"in": {
+  "input": "65c dana st"
+},
+"expected": {
+  "properties": [
+    {
+      "layer": "osmnode",
+      "name": "Cambridge St @ Dana St",
+      "alpha3": "USA",
+      "admin0": "United States",
+      "admin1": "Massachusetts",
+      "admin1_abbr": "MA",
+      "admin2": "Middlesex County",
+      "local_admin": "Cambridge",
+      "locality": "Cambridge",
+      "neighborhood": "Mid Cambridge",
+      "text": "Cambridge St @ Dana St, Cambridge, MA"
+    }
+  ],
+  "priorityThresh": 1
+}
+```
+
 

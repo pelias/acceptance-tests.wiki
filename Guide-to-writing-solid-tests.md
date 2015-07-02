@@ -107,7 +107,7 @@ At some point in the future we will define some truths about which records are m
 
 Following on from the above, some terms are very common and there is no 'correct' answer without a geographic bias.
 
-```
+```javascript
 // literally 'main station' (rail)
 "in": {
   "input": "hauptbahnhof"

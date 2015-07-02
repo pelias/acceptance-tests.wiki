@@ -8,6 +8,8 @@ Creating separate tests for other features allows you file them in the correct d
 
 The case below is a good example of this, it is **very** strict in that the query must return these exact 2 records in the top 2 results. If a change is made to *any* of the properties the test will fail.
 
+We can actually change it to be *even more* strict while making the test less brittle. I am assuming that we are testing that "yankee stadium in the bronx should be the top result for the query 'yankee stadium'"
+
 ```javascript
 // bad
 "in": {

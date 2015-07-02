@@ -6,8 +6,41 @@ Ask yourself "what am I testing here?" and focus on asserting that single behavi
 
 Creating separate tests for other features allows you file them in the correct directory and group and run similar cases easily.
 
-bad:
+example of a brittle test case with too much going on:
 
+```javascript
+"in": {
+  "input": "yankee stadium"
+},
+"expected": {
+  "properties": [
+    {
+      "layer": "osmway",
+      "name": "Yankee Stadium",
+      "alpha3": "USA",
+      "admin0": "United States",
+      "admin1": "New York",
+      "admin1_abbr": "NY",
+      "admin2": "Bronx County",
+      "local_admin": "Bronx",
+      "locality": "New York",
+      "neighborhood": "West Concourse",
+      "text": "Yankee Stadium, Bronx, NY"
+    },
+    {
+      "layer": "geoname",
+      "name": "Yankee Stadium",
+      "alpha3": "USA",
+      "admin0": "United States",
+      "admin1": "New York",
+      "admin2": "Bronx",
+      "text": "Yankee Stadium, Bronx, NY",
+      "admin1_abbr": "NY"
+    }
+  ],
+  "priorityThresh": 2
+}
+```
 
 #### Use a complete and unambiguous name when not testing linguistics
 

@@ -85,12 +85,18 @@ At some point in the future we will define some truths about which records are m
   "priorityThresh": 5
 }
 
-// better
+// best
+"endpoint": "suggest/coarse",
 "in": {
-  "input": "union square, ny"
+  "lat": 9.91,
+  "lon": 78.10,
+  "input": "Singarpuram, Madurai, Tamil Nadu"
 },
 "expected": {
-  "properties": [ { "text": "Union Square, New York County, NY" } ],
+  "properties": [ {
+    "text": "Singarpuram, Madurai, Tamil Nadu",
+    "layer": "neighborhood"
+  } ],
   "priorityThresh": 5
 }
 ```

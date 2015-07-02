@@ -58,6 +58,8 @@ We can actually change it to be *even more* strict while making the test less br
 },
 ```
 
+---
+
 #### Use a complete and unambiguous name when not testing linguistics
 
 bad:

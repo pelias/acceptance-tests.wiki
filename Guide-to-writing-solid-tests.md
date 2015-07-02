@@ -53,13 +53,9 @@ We can actually change it to be *even more* strict while making the test less br
   "input": "yankee stadium"
 },
 "expected": {
-  "properties": [
-    {
-      "text": "Yankee Stadium, Bronx, NY"
-    }
-  ],
+  "properties": [ { "text": "Yankee Stadium, Bronx, NY" } ],
   "priorityThresh": 1
-}
+},
 ```
 
 #### Use a complete and unambiguous name when not testing linguistics
